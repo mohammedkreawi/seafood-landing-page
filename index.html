@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="مرسى الخيرات - متجر متخصص في تقديم أجود أنواع الأسماك والمأكولات البحرية الطازجة يومياً وفق أعلى معايير الجودة والنظافة.">
+  <title>مرسى الخيرات | للأسماك والمأكولات البحرية الطازجة</title>
+
+  <!-- استدعاء خط Cairo من Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- ربط ملف التنسيق الخارجي -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 1. الهيدر وشريط التنقل (Header & Navbar) -->
+  <header class="site-header" id="top">
+    <div class="container header-container">
+      <a href="#hero" class="brand-logo" aria-label="العودة إلى الرئيسية - مرسى الخيرات">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="19" stroke="currentColor" stroke-width="2" opacity="0.25" />
+          <path d="M9 21C13 15 21 14 28 19C30 20.4 31.5 21 32 21C31.5 21 30 21.6 28 23C21 28 13 27 9 21Z"
+            stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M9 21L5.5 17.5M9 21L5.5 24.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+            stroke-linejoin="round" />
+          <circle cx="25.5" cy="20" r="1.4" fill="#FF7F50" />
+        </svg>
+        <div class="logo-text">
+          <span class="logo-title">مرسى الخيرات</span>
+          <span class="logo-subtitle">للمأكولات البحرية الطازجة</span>
+        </div>
+      </a>
+
+      <!-- زر القائمة للهواتف (Hamburger Menu) -->
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="فتح قائمة التنقل" aria-expanded="false"
+        aria-controls="primaryNav">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <!-- روابط التنقل -->
+      <nav class="primary-nav" id="primaryNav" aria-label="التنقل الرئيسي">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link">الرئيسية</a></li>
+          <li><a href="#about" class="nav-link">نبذة عنا</a></li>
+          <li><a href="#seafood" class="nav-link">أصنافنا البحرية</a></li>
+          <li><a href="#features" class="nav-link">مميزاتنا</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">موقعنا وتواصل معنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. القسم الرئيسي (Hero Section) -->
+    <section class="hero-section" id="hero">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-content">
+        <span class="hero-badge">صيد يومي طازج من البحر إلى مائدتكم</span>
+        <h1 class="hero-title">نكهة البحر الأصيلة وجودة لا تُضاهى كل يوم</h1>
+        <p class="hero-description">
+          في متجر مرسى الخيرات، يجمعنا الشغف بتقديم أجود خيرات البحر الطازجة المنتقاة بعناية فائقة من مصادر موثوقة، مع
+          تجهيز احترافي يحفظ النكهة والقيمة الغذائية.
+        </p>
+        <div class="hero-actions">
+          <a href="#seafood" class="btn btn-accent">
+            <span>استكشف أصنافنا</span>
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 5v14M19 12l-7 7-7-7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. قسم نبذة عنا (About Us) -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="section-tag">قصتنا وشغفنا</span>
+          <h2 class="section-title">خبرة ممتدة في انتقاء أجود خيرات البحار</h2>
+          <p class="about-text">
+            بدأت رحلة <strong>مرسى الخيرات</strong> من حبٍّ صادق للبحر ومعرفةٍ دقيقة بأسرار المأكولات البحرية الطازجة.
+            نحن نؤمن بأن الجودة تبدأ من لحظة الصيد، لذا نحرص على استلام شحناتنا فجر كل يوم مباشرة من قوارب الصيد المحلية
+            والمصادر البحرية المعتمدة.
+          </p>
+          <p class="about-text">
+            يلتزم فريقنا المتخصص بأعلى معايير النظافة والسلامة الغذائية في التبريد والتنظيف والتقطيع، لنضمن لكم تجربة
+            مميزة تليق بذوقكم الرفيع وتمنحكم راحة البال عند تحضير وجباتكم العائلية.
+          </p>
+
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <span>فحص يومي دقيق لجودة الأسماك ونضارتها</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <span>تنظيف وتجهيز مخصص حسب طريقة الطهي المرغوبة</span>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <span>حفظ مستمر في درجات تبريد مثالية بالثلج النقي</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-media">
+          <div class="about-image-wrapper">
+            <img src="https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?auto=format&fit=crop&w=1200&q=80"
+              alt="تشكيلة متنوعة من الأسماك والمأكولات البحرية الطازجة المحفوظة على الثلج المجروش" class="about-image"
+              loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. قسم أصنافنا البحرية (Our Seafood Showcase) -->
+    <section class="section seafood-section" id="seafood">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">تشكيلتنا المختارة</span>
+          <h2 class="section-title">أصنافنا البحرية الطازجة</h2>
+          <p class="section-subtitle">
+            نختار لكم يومياً مجموعة غنية من أشهر الأسماك والرخويات والقشريات، مع توضيح مصدرها وأفضل طرق تحضيرها.
+          </p>
+        </header>
+
+        <div class="seafood-grid">
+          <!-- البطاقة 1 -->
+          <article class="seafood-card">
+            <div class="card-image-box">
+              <img src="https://images.unsplash.com/photo-1610294394708-7053ca773103?auto=format&fit=crop&w=900&q=80"
+                alt="شرائح السلمون الطازج بلونها الوردي الطبيعي" class="card-image" loading="lazy">
+              <span class="card-badge">مياه باردة نقية</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">السلمون الطازج</h3>
+              <p class="card-description">
+                يُستقدم من المياه الباردة الصافية في شمال الأطلسي، ويتميز بلحمه الطري الغني بأحماض أوميغا 3. مثالي للشوي
+                بالفرن مع الأعشاب والليمون أو التحمير السريع على المقلاة.
+              </p>
+            </div>
+          </article>
+
+          <!-- البطاقة 2 -->
+          <article class="seafood-card">
+            <div class="card-image-box">
+              <img src="https://images.unsplash.com/photo-1703756292793-287f082d3a45?auto=format&fit=crop&w=900&q=80"
+                alt="الجمبري الجامبو الطازج معروضاً على طبقة من الثلج" class="card-image" loading="lazy">
+              <span class="card-badge">صيد بحري يومي</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">الجمبري الجامبو</h3>
+              <p class="card-description">
+                روبيان بحري فاخر بحجم كبير ونكهة طبيعية حلوة وقوام متماسك. يتألق عند شوائه على الفحم مع تتبيلة الثوم
+                والزبدة، أو طهيه في الطواجن البحرية والأرز الصيادية.
+              </p>
+            </div>
+          </article>
+
+          <!-- البطاقة 3 -->
+          <article class="seafood-card">
+            <div class="card-image-box">
+              <img src="https://images.unsplash.com/photo-1757904257581-7d07669faddb?auto=format&fit=crop&w=900&q=80"
+                alt="أسماك الدنيس البحري الفضية اللامعة على الثلج" class="card-image" loading="lazy">
+              <span class="card-badge">المتوسط والخليج</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">الدنيس البحري</h3>
+              <p class="card-description">
+                من أشهر أسماك البحر الأبيض المتوسط، يمتاز بلحم أبيض ناصع ونكهة متوازنة ولذيذة. يُفضَّل شواؤه كاملاً
+                بالردة أو بالفرن مع شرائح البطاطس والكمون والليمون.
+              </p>
+            </div>
+          </article>
+
+          <!-- البطاقة 4 -->
+          <article class="seafood-card">
+            <div class="card-image-box">
+              <img src="https://images.unsplash.com/photo-1784043436637-ab9f19bcfcc1?auto=format&fit=crop&w=900&q=80"
+                alt="سمك القاروص الطازج المحفوظ في الثلج" class="card-image" loading="lazy">
+              <span class="card-badge">مياه عميقة</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">القاروص</h3>
+              <p class="card-description">
+                سمك بحري فاخر يُعرف بقوامه المتماسك وقلة أشواكه وطعمه الشهي. مناسب جداً للشوي بملح البحر أو الطهي على
+                البخار مع زيت الزيتون والزعتر البري.
+              </p>
+            </div>
+          </article>
+
+          <!-- البطاقة 5 -->
+          <article class="seafood-card">
+            <div class="card-image-box">
+              <img src="https://images.unsplash.com/photo-1788484607293-52afbf30af52?auto=format&fit=crop&w=900&q=80"
+                alt="السبيط والرخويات البحرية الطازجة على الثلج" class="card-image" loading="lazy">
+              <span class="card-badge">تجهيز طازج</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">السبيط (الكاليماري)</h3>
+              <p class="card-description">
+                سبيط طازج يتم تنظيفه وتجهيزه بعناية فائقة للحفاظ على ليونته. يُحضَّر كحلقات مقرمشة، أو محشواً بالأرز
+                والأعشاب، كما يضفي مذاقاً غنياً على أطباق المكرونة البحرية.
+              </p>
+            </div>
+          </article>
+
+          <!-- البطاقة 6 -->
+          <article class="seafood-card">
+            <div class="card-image-box">
+              <img src="https://images.unsplash.com/photo-1773739685848-a46fb41ae4f0?auto=format&fit=crop&w=900&q=80"
+                alt="شرائح فيليه الهامور الأبيض الطازج" class="card-image" loading="lazy">
+              <span class="card-badge">خالي من الشوك</span>
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">فيليه الهامور</h3>
+              <p class="card-description">
+                أجود شرائح الهامور المحلي المقطعة بدقة والخالية من العظام، بلحم أبيض سميك وغني. مثالي للقلي الذهبي
+                المقرمش أو الطهي في صواني الكاري والطماطم.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. قسم لماذا تختارنا (Features) -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">معاييرنا وقيمنا</span>
+          <h2 class="section-title">لماذا تختار متجر مرسى الخيرات؟</h2>
+          <p class="section-subtitle">
+            نضع رضاكم وثقتكم في مقدمة أولوياتنا عبر الالتزام الصارم بالجودة منذ لحظة الصيد وحتى وصولها إليكم.
+          </p>
+        </header>
+
+        <div class="features-grid">
+          <!-- ميزة 1 -->
+          <div class="feature-card">
+            <div class="feature-icon-wrap" aria-hidden="true">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12c2-3 5-5 10-5 3.5 0 6.5 1.5 9 5-2.5 3.5-5.5 5-9 5-5 0-8-2-10-5z" />
+                <circle cx="15.5" cy="11" r="1" fill="currentColor" />
+                <path d="M2 12l-1-3m1 3l-1 3" />
+              </svg>
+            </div>
+            <h3 class="feature-title">صيد يومي طازج 100%</h3>
+            <p class="feature-text">
+              نستقبل إمداداتنا البحرية يومياً في ساعات الفجر الأولى مباشرة من مراكب الصيد، لنضمن لكم أسماكاً طازجة بأعين
+              لامعة وقوام متماسك ونكهة طبيعية أصيلة.
+            </p>
+          </div>
+
+          <!-- ميزة 2 -->
+          <div class="feature-card">
+            <div class="feature-icon-wrap" aria-hidden="true">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="feature-title">أعلى معايير النظافة والتجهيز</h3>
+            <p class="feature-text">
+              نطبق إجراءات تعقيم صارمة في جميع مراحل العرض والتنظيف والتقطيع، باستخدام مياه نقية وأدوات مخصصة لكل نوع
+              للحفاظ على سلامة الغذاء ونقائه.
+            </p>
+          </div>
+
+          <!-- ميزة 3 -->
+          <div class="feature-card">
+            <div class="feature-icon-wrap" aria-hidden="true">
+              <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11" />
+              </svg>
+            </div>
+            <h3 class="feature-title">خبرة طويلة في المأكولات البحرية</h3>
+            <p class="feature-text">
+              يمتلك فريقنا معرفة عميقة بأنواع الأسماك ومواسمها، ويسعد دائماً بتقديم النصيحة لاختيار الصنف الأنسب لوصفتكم
+              وطريقة التحضير المفضلة لديكم.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. قسم التواصل والموقع (Location & Contact Info) -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <header class="section-header">
+          <span class="section-tag">زورونا في المتجر</span>
+          <h2 class="section-title">موقعنا ومعلومات التواصل</h2>
+          <p class="section-subtitle">
+            يسعدنا استقبالكم يومياً في فرعنا للاطلاع على التشكيلة اليومية الطازجة واختيار ما يناسب مائدتكم.
+          </p>
+        </header>
+
+        <div class="contact-grid">
+          <!-- العنوان -->
+          <div class="contact-card">
+            <div class="contact-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+            </div>
+            <h3 class="contact-title">العنوان</h3>
+            <p class="contact-detail">شارع الكورنيش البحري، حي المرسى</p>
+            <p class="contact-sub">بجوار سوق الميناء المركزي</p>
+          </div>
+
+          <!-- أوقات العمل -->
+          <div class="contact-card">
+            <div class="contact-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10" />
+                <polyline points="12 6 12 12 16 14" />
+              </svg>
+            </div>
+            <h3 class="contact-title">أوقات العمل اليومية</h3>
+            <p class="contact-detail">السبت – الخميس: 8:00 صباحاً – 10:00 مساءً</p>
+            <p class="contact-sub">الجمعة: 1:30 ظهراً – 10:30 مساءً</p>
+          </div>
+
+          <!-- أرقام الهاتف -->
+          <div class="contact-card">
+            <div class="contact-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </div>
+            <h3 class="contact-title">أرقام الهاتف</h3>
+            <p class="contact-detail">
+              <a href="tel:+218910000001" class="contact-link" dir="ltr">+218 91 000 0001</a>
+            </p>
+            <p class="contact-sub">
+              <a href="tel:+218920000002" class="contact-link" dir="ltr">+218 92 000 0002</a>
+            </p>
+          </div>
+
+          <!-- التواصل الاجتماعي -->
+          <div class="contact-card">
+            <div class="contact-icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="18" cy="5" r="3" />
+                <circle cx="6" cy="12" r="3" />
+                <circle cx="18" cy="19" r="3" />
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49" />
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49" />
+              </svg>
+            </div>
+            <h3 class="contact-title">منصات التواصل</h3>
+            <p class="contact-sub">تابعوا تحديثات الصيد اليومي</p>
+            <div class="social-links">
+              <a href="#" class="social-btn" aria-label="إنستغرام مرسى الخيرات">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+                </svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="فيسبوك مرسى الخيرات">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+              <a href="#" class="social-btn" aria-label="واتساب مرسى الخيرات">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" aria-hidden="true">
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. الفوتر (Footer) -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-about">
+        <div class="footer-brand">
+          <span class="footer-brand-name">مرسى الخيرات</span>
+          <span class="footer-brand-tag">للأسماك والمأكولات البحرية</span>
+        </div>
+        <p class="footer-description">
+          وجهتكم الموثوقة للأسماك الطازجة والمأكولات البحرية المختارة بعناية، نجمع بين جودة الصيد اليومي وأعلى معايير
+          النظافة والتجهيز الاحترافي.
+        </p>
+      </div>
+
+      <div class="footer-links-col">
+        <h3 class="footer-heading">روابط سريعة</h3>
+        <ul class="footer-links">
+          <li><a href="#hero">الرئيسية</a></li>
+          <li><a href="#about">نبذة عنا</a></li>
+          <li><a href="#seafood">أصنافنا البحرية</a></li>
+          <li><a href="#features">مميزاتنا</a></li>
+          <li><a href="#contact">موقعنا وتواصل معنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-info-col">
+        <h3 class="footer-heading">ساعات الاستقبال</h3>
+        <p class="footer-info-text">يومياً من الثامنة صباحاً حتى العاشرة مساءً</p>
+        <p class="footer-info-text">شارع الكورنيش البحري، حي المرسى</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p class="copyright">
+          جميع الحقوق محفوظة &copy; 2026 متجر مرسى الخيرات للأسماك والمأكولات البحرية.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- كود JavaScript البسيط للتنقل السلس وقائمة الموبايل -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const menuToggle = document.getElementById('menuToggle');
+      const primaryNav = document.getElementById('primaryNav');
+      const navLinks = document.querySelectorAll('.nav-link, .footer-links a, .hero-actions a, .brand-logo');
+
+      // فتح وإغلاق قائمة الموبايل
+      if (menuToggle && primaryNav) {
+        menuToggle.addEventListener('click', () => {
+          const isOpen = primaryNav.classList.toggle('is-open');
+          menuToggle.classList.toggle('is-active', isOpen);
+          menuToggle.setAttribute('aria-expanded', String(isOpen));
+          menuToggle.setAttribute('aria-label', isOpen ? 'إغلاق قائمة التنقل' : 'فتح قائمة التنقل');
+        });
+
+        // إغلاق القائمة عند الضغط على زر Escape
+        document.addEventListener('keydown', (event) => {
+          if (event.key === 'Escape' && primaryNav.classList.contains('is-open')) {
+            primaryNav.classList.remove('is-open');
+            menuToggle.classList.remove('is-active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'فتح قائمة التنقل');
+          }
+        });
+      }
+
+      // التنقل السلس (Smooth Scrolling) مع مراعاة ارتفاع الهيدر الثابت
+      navLinks.forEach((link) => {
+        link.addEventListener('click', (event) => {
+          const targetId = link.getAttribute('href');
+          if (!targetId || !targetId.startsWith('#')) return;
+
+          const targetElement = document.querySelector(targetId);
+          if (!targetElement) return;
+
+          event.preventDefault();
+
+          const header = document.querySelector('.site-header');
+          const headerHeight = header ? header.offsetHeight : 0;
+          const elementPosition = targetElement.getBoundingClientRect().top + window.pageYOffset;
+          const offsetPosition = targetId === '#hero' ? 0 : elementPosition - headerHeight;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+
+          // إغلاق قائمة الموبايل تلقائياً بعد اختيار الرابط
+          if (primaryNav && primaryNav.classList.contains('is-open')) {
+            primaryNav.classList.remove('is-open');
+            menuToggle.classList.remove('is-active');
+            menuToggle.setAttribute('aria-expanded', 'false');
+            menuToggle.setAttribute('aria-label', 'فتح قائمة التنقل');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
